@@ -20,8 +20,7 @@ Modelagem-de-Dominio
 ├── referencia/
 │   ├── _MD, Atividades.pdf              # arquivo de referência do professor
 │   └── aulas-pdf/                       # decks das aulas + plano de ensino
-├── autoavaliacao.csv                    # planilha de autoavaliação (mesma tabela abaixo)
-└── roteiro-video.md                     # roteiro do vídeo de apresentação (≤ 15 min)
+└── autoavaliacao.csv                    # planilha de autoavaliação (mesma tabela abaixo)
 ```
 
 ---
@@ -103,4 +102,3 @@ Modelagem-de-Dominio
 
 - As atividades individuais de aula foram **realizadas individualmente** (não houve colaboração além das dinâmicas coletivas com orientação explícita de colaboração nos workshops/grupos).
 - Todas as datas/horas refletem o momento de conclusão do arquivo de registro (data de criação do .md).
-- Vídeo de apresentação: roteiro em [`roteiro-video.md`](roteiro-video.md), seguindo a mesma ordem da tabela.
